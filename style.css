@@ -667,3 +667,8 @@ body { font-family: var(--font); background: var(--bg-deep); color: var(--text);
   .contact-grid { grid-template-columns: 1fr; }
   .hero::before, .hero::after, .hero-corner-bl, .hero-corner-br { width: 40px; height: 40px; }
 }
+
+/* Office photo (portrait 809x1080) */
+.office-photo { margin: 32px auto 0; max-width: 380px; width: 100%; }
+.office-photo img { display: block; width: 100%; height: auto; aspect-ratio: 809 / 1080; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); }
+@media (max-width: 480px) { .office-photo { max-width: 100%; } }
