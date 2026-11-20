@@ -29,7 +29,7 @@ const groupI18n = {
     contact_pobox_label: "Boîte Postale",
     contact_pobox_value: "B.P. 1190",
     contact_location_label: "Localisation",
-    contact_location_value: "Yaoundé, Maetur Nkomo — Antenne Orange, Cameroun",
+    contact_location_value: "Yaoundé 4, Rue 4.409, Maetur Nkomo — Antenne Orange, Cameroun",
     contact_facebook_label: "Facebook",
 
     /* ---------- GROUP HUB ---------- */
@@ -240,7 +240,7 @@ const groupI18n = {
     contact_pobox_label: "P.O. Box",
     contact_pobox_value: "P.O. Box 1190",
     contact_location_label: "Location",
-    contact_location_value: "Yaoundé, Maetur Nkomo — Antenne Orange, Cameroon",
+    contact_location_value: "Yaoundé 4, Rue 4.409, Maetur Nkomo — Antenne Orange, Cameroon",
     contact_facebook_label: "Facebook",
 
     hub_title: "NipponMboa",
@@ -447,7 +447,7 @@ const groupI18n = {
     contact_pobox_label: "私書箱",
     contact_pobox_value: "私書箱 1190",
     contact_location_label: "所在地",
-    contact_location_value: "ヤウンデ、Maetur Nkomo — Antenne Orange、カメルーン",
+    contact_location_value: "ヤウンデ第4区、Rue 4.409、Maetur Nkomo — Antenne Orange、カメルーン",
     contact_facebook_label: "Facebook",
 
     hub_title: "NipponMboa",
