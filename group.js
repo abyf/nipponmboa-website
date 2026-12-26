@@ -35,6 +35,8 @@ const groupI18n = {
     /* ---------- GROUP HUB ---------- */
     hub_title: "NipponMboa",
     hub_hero_title: "Un pont entre deux mondes",
+    hub_hero_name: "CENTRE D'INNOVATION NIPPONMBOA",
+    hub_hero_slogan: "La qualité japonaise chez nous",
     hub_hero_sub: "Nippon &amp; Mboa — le Japon et le « chez-nous » camerounais. NipponMboa relie l'expertise mondiale aux besoins concrets des communautés, et transforme les idées en impact tangible.",
     hub_hero_badge: "Faciliter. つなぐ. Succeed.",
     hub_hero_cta1: "Découvrir le groupe",
@@ -62,25 +64,14 @@ const groupI18n = {
       <li>Vous avez la motivation d'investir en vous-même</li>
     </ul>`,
     news_2_date: "Décembre 2026",
-    news_3_title: "SÉMINAIRE EN LIGNE : Transfert Technologique & Matchmaking Business Japon-Cameroun",
-    news_3_desc: `<p><strong>Samedi 19 septembre 2026</strong><br>10h00 – 11h00<br>En direct sur Zoom - Gratuit</p>
-    <p>NipponMboa Business Services vise à connecter le Japon et le Cameroun pour le transfert technologique et la collaboration commerciale.</p>
-    <p><strong>Opportunités présentées :</strong></p>
+    news_3_title: "SÉANCES GRATUITES : Club de Japonais & Club d'Anglais — 23 et 30 janvier 2027",
+    news_3_desc: `<p><strong>Samedi 23 et 30 janvier 2027</strong><br>Gratuit, en présentiel, ouvert à tous</p>
     <ul class="slide-bullet-list">
-      <li>Partenariats Véhicules d'Occasion</li>
-      <li>Co-Création B2B</li>
-      <li>Matchmaking Subventions & Financement</li>
-      <li>Matchmaking Pitch & Partenariat</li>
+      <li><strong>Japonais pour étudier et faire carrière au Japon :</strong> 13h00 – 15h00. Séance de découverte pour débutants, en présentiel.</li>
+      <li><strong>Club d'anglais (Parlez. Osez. Brillez !) :</strong> 10h00 – 12h00. Pratiquez l'oral dans une ambiance conviviale.</li>
     </ul>
-    <p><strong>Ce séminaire s'adresse aux :</strong></p>
-    <ul class="slide-bullet-list">
-      <li>Entreprises</li>
-      <li>Startups</li>
-      <li>PME</li>
-      <li>ONG & Associations</li>
-      <li>Innovateurs</li>
-    </ul>`,
-    news_3_date: "19 Septembre 2026",
+    <p>Lieu : Maetur Nkomo, Yaoundé 4, Rue 4.409. Inscription via le QR code du flyer, par e-mail à nipponmboa@gmail.com ou au +237 696 311 555.</p>`,
+    news_3_date: "23 & 30 Janvier 2027",
     news_4_title: "Académie de Langues NipponMboa",
     news_4_desc: "NipponMboa a lancé son Académie de langues (https://languageacademy.nipponmboa.com), proposant des cours en autonomie en japonais, français et anglais aux apprenants intéressés à travers le monde. L'académie est gratuite et constitue une ressource complémentaire pour les apprenants inscrits à des programmes de longue durée, en présentiel ou en ligne.",
     news_4_date: "Janvier 2027",
@@ -245,6 +236,8 @@ const groupI18n = {
 
     hub_title: "NipponMboa",
     hub_hero_title: "A bridge between two worlds",
+    hub_hero_name: "NIPPONMBOA INNOVATION CENTER",
+    hub_hero_slogan: "Japanese quality, right here at home",
     hub_hero_sub: "Nippon &amp; Mboa — Japan and the Cameroonian sense of “home.” NipponMboa connects global expertise to the real needs of communities, turning ideas into tangible impact.",
     hub_hero_badge: "Facilitate. つなぐ. Succeed.",
     hub_hero_cta1: "Explore the group",
@@ -272,25 +265,14 @@ const groupI18n = {
       <li>You have the motivation to invest in yourself</li>
     </ul>`,
     news_2_date: "December 2026",
-    news_3_title: "ONLINE SEMINAR: Japan-Cameroon Technology Transfer & Business Matchmaking",
-    news_3_desc: `<p><strong>Saturday, September 19th, 2026</strong><br>10:00 AM – 11:00 AM<br>Live on Zoom - Free</p>
-    <p>NipponMboa Business Services aims to bridge Japan and Cameroon for technology transfer and business collaboration.</p>
-    <p><strong>Opportunities Presented:</strong></p>
+    news_3_title: "FREE SESSIONS: Japanese Club & English Club — January 23 and 30, 2027",
+    news_3_desc: `<p><strong>Saturdays, January 23 and 30, 2027</strong><br>Free, in person, open to everyone</p>
     <ul class="slide-bullet-list">
-      <li>Used Vehicle Partnerships</li>
-      <li>B2B Co-Creation</li>
-      <li>Grant & Funding Matchmaking</li>
-      <li>Pitch & Partnership Matchmaking</li>
+      <li><strong>Japanese to study and build a career in Japan:</strong> 1:00 PM – 3:00 PM. Discovery session for beginners, in person.</li>
+      <li><strong>English Club (Speak. Dare. Shine!):</strong> 10:00 AM – 12:00 PM. Practice speaking in a friendly setting.</li>
     </ul>
-    <p><strong>This seminar is for:</strong></p>
-    <ul class="slide-bullet-list">
-      <li>Corporations</li>
-      <li>Startups</li>
-      <li>SMEs</li>
-      <li>NGOs & Associations</li>
-      <li>Innovators & Idea Holders</li>
-    </ul>`,
-    news_3_date: "September 19, 2026",
+    <p>Venue: Maetur Nkomo, Yaoundé 4, Rue 4.409. Register with the QR code on the flyer, by email at nipponmboa@gmail.com or at +237 696 311 555.</p>`,
+    news_3_date: "Jan 23 & 30, 2027",
     news_4_title: "NipponMboa Language Academy",
     news_4_desc: "NipponMboa has launched its Language Academy (https://languageacademy.nipponmboa.com), offering self-paced courses in Japanese, French, and English to interested learners worldwide. The academy is free and serves as a complementary resource for learners enrolled in long-term programs, whether in-person or online.",
     news_4_date: "January 2027",
@@ -452,6 +434,8 @@ const groupI18n = {
 
     hub_title: "NipponMboa",
     hub_hero_title: "二つの世界をつなぐ架け橋",
+    hub_hero_name: "ニッポンムボア・イノベーションセンター",
+    hub_hero_slogan: "日本品質を、私たちの身近に",
     hub_hero_sub: "Nippon（日本）と Mboa（カメルーンの「故郷」）。NipponMboa は世界の専門知識を地域の具体的なニーズへとつなぎ、アイデアを確かな成果に変えます。",
     hub_hero_badge: "Facilitate. つなぐ. Succeed.",
     hub_hero_cta1: "グループを見る",
@@ -479,25 +463,14 @@ const groupI18n = {
       <li>自己投資する意欲のある方</li>
     </ul>`,
     news_2_date: "2026年12月",
-    news_3_title: "オンラインセミナー：日本・カメルーン技術移転＆ビジネスマッチメイキング",
-    news_3_desc: `<p><strong>2026年9月19日（土）</strong><br>10:00 – 11:00<br>Zoomライブ配信 - 無料</p>
-    <p>NipponMboa Business Servicesは、技術移転とビジネス協力のために日本とカメルーンを結びます。</p>
-    <p><strong>提供する機会：</strong></p>
+    news_3_title: "無料体験セッション：日本語クラブ＆英語クラブ — 2027年1月23日・30日",
+    news_3_desc: `<p><strong>2027年1月23日（土）・30日（土）</strong><br>無料・対面開催・どなたでも参加できます</p>
     <ul class="slide-bullet-list">
-      <li>中古車両パートナーシップ</li>
-      <li>B2B共創</li>
-      <li>助成金・資金調達マッチング</li>
-      <li>ピッチ＆パートナーシップマッチング</li>
+      <li><strong>日本で学び、働くための日本語：</strong>13:00 – 15:00。初心者向けの体験セッション（対面）。</li>
+      <li><strong>英語クラブ（Speak. Dare. Shine!）：</strong>10:00 – 12:00。和やかな雰囲気で会話を練習します。</li>
     </ul>
-    <p><strong>対象：</strong></p>
-    <ul class="slide-bullet-list">
-      <li>企業</li>
-      <li>スタートアップ</li>
-      <li>中小企業</li>
-      <li>NGO・協会</li>
-      <li>イノベーター・アイデア保有者</li>
-    </ul>`,
-    news_3_date: "2026年9月19日",
+    <p>会場：Maetur Nkomo, Yaoundé 4, Rue 4.409。チラシのQRコード、nipponmboa@gmail.com、または +237 696 311 555 からお申し込みください。</p>`,
+    news_3_date: "2027年1月23日・30日",
     news_4_title: "NipponMboa言語アカデミー",
     news_4_desc: "NipponMboaは言語アカデミー（https://languageacademy.nipponmboa.com）を開設し、世界中の学習者に日本語、フランス語、英語の自習コースを提供しています。アカデミーは無料で、対面またはオンラインの長期プログラムに登録している学習者のための補完的なリソースとして機能します。",
     news_4_date: "2027年1月",
