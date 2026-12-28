@@ -197,8 +197,8 @@ const groupI18n = {
     t_f2_desc: "Installation et maintenance des systèmes électriques : câblage, tableaux, sécurité, dépannage et mise aux normes pour bâtiments résidentiels et professionnels.",
     t_f3_title: "Développement web",
     t_f3_desc: "Conception et développement de sites et d'applications web : HTML, CSS, JavaScript, bases de données et mise en ligne, à travers des projets concrets.",
-    t_f4_title: "Développement d'applications mobiles",
-    t_f4_desc: "Création d'applications mobiles pour Android et iOS : interfaces, logique applicative, connexion aux services en ligne et publication.",
+    t_f4_title: "Développement d'applications mobiles (Flutter / React Native)",
+    t_f4_desc: "Création d'applications mobiles multiplateformes pour Android et iOS avec Flutter et React Native : interfaces, logique applicative, connexion aux services en ligne et publication.",
     t_f5_title: "Techniciens et ingénieurs des centres de données",
     t_f5_desc: "Installation, exploitation et maintenance des serveurs, réseaux, alimentation et refroidissement des centres de données, selon les standards de l'industrie.",
 
@@ -403,8 +403,8 @@ const groupI18n = {
     t_f2_desc: "Installation and maintenance of electrical systems: wiring, panels, safety, troubleshooting and compliance for residential and professional buildings.",
     t_f3_title: "Web development",
     t_f3_desc: "Design and development of websites and web applications: HTML, CSS, JavaScript, databases and deployment, through real projects.",
-    t_f4_title: "Mobile app development",
-    t_f4_desc: "Building mobile apps for Android and iOS: interfaces, app logic, connection to online services and publishing.",
+    t_f4_title: "Mobile app development (Flutter / React Native)",
+    t_f4_desc: "Building cross-platform mobile apps for Android and iOS with Flutter and React Native: interfaces, app logic, connection to online services and publishing.",
     t_f5_title: "Data center technicians and engineers",
     t_f5_desc: "Installation, operation and maintenance of servers, networking, power and cooling in data centers, to industry standards.",
 
@@ -609,8 +609,8 @@ const groupI18n = {
     t_f2_desc: "電気系統の設置と保守：配線、分電盤、安全、トラブル対応、住宅・業務用建物の法令適合。",
     t_f3_title: "ウェブ開発",
     t_f3_desc: "ウェブサイトとウェブアプリの設計・開発：HTML、CSS、JavaScript、データベース、公開までを実践的なプロジェクトで学びます。",
-    t_f4_title: "モバイルアプリ開発",
-    t_f4_desc: "Android・iOS向けアプリの開発：画面設計、アプリのロジック、オンラインサービス連携、公開。",
+    t_f4_title: "モバイルアプリ開発（Flutter / React Native）",
+    t_f4_desc: "FlutterとReact Nativeを使ったAndroid・iOS向けクロスプラットフォームアプリの開発：画面設計、アプリのロジック、オンラインサービス連携、公開。",
     t_f5_title: "データセンター技術者・エンジニア",
     t_f5_desc: "データセンターのサーバー、ネットワーク、電源、冷却の設置・運用・保守を業界標準に沿って学びます。",
 
